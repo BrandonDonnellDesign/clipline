@@ -27,7 +27,7 @@ Clipline turns Twitch and Kick VOD timestamps into clean, clickable links format
    npm install
    ```
 
-2. Create `.env.local` in the project root:
+2. Copy `.env.example` to `.env.local` in the project root, then fill in the values:
 
    ```dotenv
    NEXT_PUBLIC_SITE_URL=http://localhost:3000
